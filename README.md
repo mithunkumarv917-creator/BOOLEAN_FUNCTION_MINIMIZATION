@@ -49,7 +49,7 @@ endmodule
 
 /* Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
 
-Developed by: DEEPIKA.U RegisterNumber:212225040060*/
+Developed by: Mithun Kumar V RegisterNumber:212225040236*/
 
 **Truth table**
 
